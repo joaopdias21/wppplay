@@ -1,0 +1,315 @@
+{
+  "cookies": [
+    {
+      "name": "wa_ul",
+      "value": "3766f91b-ae19-4f8e-9efa-88e1ad4244da",
+      "domain": ".web.whatsapp.com",
+      "path": "/",
+      "expires": 1772133737.018782,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "wa_web_lang_pref",
+      "value": "pt_BR",
+      "domain": ".web.whatsapp.com",
+      "path": "/",
+      "expires": 1766776938,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://web.whatsapp.com",
+      "localStorage": [
+        {
+          "name": "BLTrs7aPo4WUhvD3pNtboQ==",
+          "value": "\"NOT_ACCEPTED\""
+        },
+        {
+          "name": "34v+3EtEFAz5KOsQdoBiBQ==",
+          "value": "\"NOT_ACCEPTED\""
+        },
+        {
+          "name": "WAMms4Conn",
+          "value": "{\"queryStartTime\":\"2025-11-28T19:22:26.912Z\",\"auth\":\"Ac3pT266q60yYQMPax-cYPtABZdHCLKcEE2nE_57OMaG9A\",\"hosts\":[{\"hostname\":\"media-gru2-2.cdn.whatsapp.net\",\"class\":null,\"ips\":[{\"ip4\":\"157.240.12.53\",\"ip6\":\"2a03:2880:f205:2c5:face:b00c:0:167\"}],\"fallback\":{\"hostname\":\"media-gig4-2.cdn.whatsapp.net\",\"class\":null,\"ips\":[{\"ip4\":\"31.13.91.60\",\"ip6\":\"2a03:2880:f27c:1cd:face:b00c:0:167\"}]},\"type\":\"primary\",\"rules\":[{\"download\":[\"ppic\",\"md-app-state\",\"thumbnail-document\",\"biz-cover-photo\",\"ptt\",\"audio\",\"document\",\"thumbnail-link\",\"md-msg-hist\"]},{\"upload\":[\"image\",\"sticker\",\"ptt\",\"audio\",\"document\",\"video\",\"gif\",\"ppic\",\"md-app-state\",\"md-msg-hist\",\"template\",\"thumbnail-image\",\"thumbnail-video\",\"thumbnail-document\",\"thumbnail-link\",\"payment-bg-image\",\"biz-cover-photo\",\"preview\",\"newsletter-music-artwork\",\"newsletter-audio\",\"newsletter-document\",\"newsletter-image\",\"newsletter-gif\",\"newsletter-ptt\",\"newsletter-sticker\",\"newsletter-thumbnail-link\",\"newsletter-video\",\"sticker-pack\",\"thumbnail-sticker-pack\",\"music-artwork\",\"group-history\"]},{\"downloadBuckets\":[\"0\"]}]},{\"hostname\":\"media.fcgh62-1.fna.whatsapp.net\",\"class\":null,\"ips\":[{\"ip4\":\"168.0.99.33\",\"ip6\":\"2804:2cac:1111:1110:face:b00c:3333:7020\"}],\"fallback\":{\"hostname\":\"media-gru1-1.cdn.whatsapp.net\",\"class\":null,\"ips\":[{\"ip4\":\"157.240.222.60\",\"ip6\":\"2a03:2880:f248:c7:face:b00c:0:167\"}]},\"type\":\"primary\",\"rules\":[{\"download\":[\"video\",\"image\",\"gif\",\"sticker\",\"thumbnail-image\",\"thumbnail-video\"]},{\"downloadBuckets\":[\"101\",\"104\"]}]},{\"hostname\":\"media.fcgh62-1.fna.whatsapp.net\",\"class\":null,\"ips\":[{\"ip4\":\"168.0.99.33\",\"ip6\":\"2804:2cac:1111:1110:face:b00c:3333:7020\"}],\"fallback\":{\"hostname\":\"media-gru1-2.cdn.whatsapp.net\",\"class\":null,\"ips\":[{\"ip4\":\"157.240.226.60\",\"ip6\":\"2a03:2880:f248:1cd:face:b00c:0:167\"}]},\"type\":\"primary\",\"rules\":[{\"download\":[\"video\",\"image\",\"gif\",\"sticker\",\"thumbnail-image\",\"thumbnail-video\"]},{\"downloadBuckets\":[\"100\",\"103\",\"108\",\"110\"]}]},{\"hostname\":\"media.fcgh62-1.fna.whatsapp.net\",\"class\":null,\"ips\":[{\"ip4\":\"168.0.99.33\",\"ip6\":\"2804:2cac:1111:1110:face:b00c:3333:7020\"}],\"fallback\":{\"hostname\":\"media-gru2-1.cdn.whatsapp.net\",\"class\":null,\"ips\":[{\"ip4\":\"31.13.85.51\",\"ip6\":\"2a03:2880:f205:c5:face:b00c:0:167\"}]},\"type\":\"primary\",\"rules\":[{\"download\":[\"video\",\"image\",\"gif\",\"sticker\",\"thumbnail-image\",\"thumbnail-video\"]},{\"downloadBuckets\":[\"107\",\"109\",\"111\"]}]},{\"hostname\":\"media.fcgh62-1.fna.whatsapp.net\",\"class\":null,\"ips\":[{\"ip4\":\"168.0.99.33\",\"ip6\":\"2804:2cac:1111:1110:face:b00c:3333:7020\"}],\"fallback\":{\"hostname\":\"media-gru2-2.cdn.whatsapp.net\",\"class\":null,\"ips\":[{\"ip4\":\"157.240.12.53\",\"ip6\":\"2a03:2880:f205:2c5:face:b00c:0:167\"}]},\"type\":\"primary\",\"rules\":[{\"download\":[\"video\",\"image\",\"gif\",\"sticker\",\"newsletter-image\",\"newsletter-video\",\"newsletter-thumbnail-link\",\"newsletter-sticker\",\"newsletter-document\",\"newsletter-gif\",\"newsletter-ptt\",\"newsletter-audio\",\"thumbnail-image\",\"thumbnail-video\"]},{\"downloadBuckets\":[\"0\"]}]},{\"hostname\":\"mmg.whatsapp.net\",\"class\":null,\"ips\":[{}],\"type\":\"fallback\",\"rules\":[{\"download\":[\"image\",\"sticker\",\"ptt\",\"audio\",\"document\",\"video\",\"gif\",\"ppic\",\"md-app-state\",\"md-msg-hist\",\"template\",\"thumbnail-image\",\"thumbnail-video\",\"thumbnail-document\",\"thumbnail-link\",\"payment-bg-image\",\"biz-cover-photo\",\"preview\",\"newsletter-music-artwork\",\"newsletter-audio\",\"newsletter-document\",\"newsletter-image\",\"newsletter-gif\",\"newsletter-ptt\",\"newsletter-sticker\",\"newsletter-thumbnail-link\",\"newsletter-video\",\"sticker-pack\",\"thumbnail-sticker-pack\",\"music-artwork\",\"group-history\"]},{\"upload\":[\"image\",\"sticker\",\"ptt\",\"audio\",\"document\",\"video\",\"gif\",\"ppic\",\"md-app-state\",\"md-msg-hist\",\"template\",\"thumbnail-image\",\"thumbnail-video\",\"thumbnail-document\",\"thumbnail-link\",\"payment-bg-image\",\"biz-cover-photo\",\"preview\",\"newsletter-music-artwork\",\"newsletter-audio\",\"newsletter-document\",\"newsletter-image\",\"newsletter-gif\",\"newsletter-ptt\",\"newsletter-sticker\",\"newsletter-thumbnail-link\",\"newsletter-video\",\"sticker-pack\",\"thumbnail-sticker-pack\",\"music-artwork\",\"group-history\"]}]}],\"ttl\":301000,\"maxBuckets\":12,\"authTTL\":21601000}"
+        },
+        {
+          "name": "WAHistorySyncStatus",
+          "value": "{\"initialCompleted\":true}"
+        },
+        {
+          "name": "WAWebTimeSpentSession",
+          "value": "{\"id\":821565173,\"startTimestampMs\":1764357752110,\"lastActivityTimestampMs\":1764357752110,\"cumulativeBitsSet\":0,\"sequenceId\":-1,\"relativeTimestampMs\":0,\"tsTimestampMs\":1764357749107,\"unifiedSessionId\":null}"
+        },
+        {
+          "name": "WABlocklistHash",
+          "value": "\"1755192239461741\""
+        },
+        {
+          "name": "AbpropsWebRefreshId",
+          "value": "4"
+        },
+        {
+          "name": "qIvqROfodp+zTJplE7Uv3g==",
+          "value": "false"
+        },
+        {
+          "name": "critical_data_synced",
+          "value": "true"
+        },
+        {
+          "name": "ekW66xfthO6RJb0G5Xcx+A==",
+          "value": "false"
+        },
+        {
+          "name": "kkKjY3UEL9x54Nb0X7taLQ==",
+          "value": "{\"memberNameTagPrimarySupport\":0}"
+        },
+        {
+          "name": "WANoiseInfoIv",
+          "value": "[\"Rjp/fQnlbxfzUXVTIcOLOg==\",\"JSuKOuwG7lm5ti03RSL8uw==\",\"82LY9ANgcg03Av8wQ1mg0A==\",\"jgyFwBkmVi/aXSVNRwPCLA==\"]"
+        },
+        {
+          "name": "ZKc4J1TGzQYCoY43KlXclg==",
+          "value": "true"
+        },
+        {
+          "name": "Ff6/Xl/Ntg913eYbucM5HQ==",
+          "value": "\"NOT_ACCEPTED\""
+        },
+        {
+          "name": "MutexBlockStrategy",
+          "value": "0"
+        },
+        {
+          "name": "BusinessProfileLidTableMigrationComplete",
+          "value": "true"
+        },
+        {
+          "name": "AM+17cx7F9vUvwh1l0AbqQ==",
+          "value": "false"
+        },
+        {
+          "name": "WAShouldCheckContactSyncStatus",
+          "value": "true"
+        },
+        {
+          "name": "j9sts5/iOoOC9dAvPwRyhw==",
+          "value": "true"
+        },
+        {
+          "name": "nDCkS4Lubu00AJnXqodJ9g==",
+          "value": "true"
+        },
+        {
+          "name": "NQwdpzdmBGAIs4JEihdgKw==",
+          "value": "true"
+        },
+        {
+          "name": "2JLP2wcQEdBtcUYUOFagEg==",
+          "value": "true"
+        },
+        {
+          "name": "cOF1wSbsOWTdxbFQ78QByg==",
+          "value": "{\"views\":0}"
+        },
+        {
+          "name": "abprops",
+          "value": "{\"abKey\":\"WoD,7we,8dh,19K,h7,3u,1sp,1K4,DJ,2R,7q,CH,Uk,2h,OK,2b,Eq,YM,7f\",\"hash\":\"4UWqd3\",\"refresh\":\"88863\",\"lastSyncTime\":1764357747228}"
+        },
+        {
+          "name": "WebEncKeySalt",
+          "value": "\"VM4fYxSPUnw1NDil3V4LCathsviAHLFN0sFmflWb1d8HUy6EmfGAcA59+3qYT3L7ZJO+BTHVAUt8LIwKD2P/UKzSgzXwVNwHXbrX74ZVDOmDjUGiJaZ0pHzxLtSl3vI/f30StPehK1GIJX5DjmuHO9qP2XD4+SGWUYNxW450adE=\""
+        },
+        {
+          "name": "WABotListLastRequestedTimestamp",
+          "value": "1764357752"
+        },
+        {
+          "name": "kKik/LjnnfeX4qYuZ9gUFw==",
+          "value": "false"
+        },
+        {
+          "name": "whatsapp-mutex",
+          "value": "\"x925823694:init_1764357738286\""
+        },
+        {
+          "name": "JnKOW3VtsaYVR39myc+Xmg==",
+          "value": "false"
+        },
+        {
+          "name": "aYu3xy2vjTRGfALJG+zZEQ==",
+          "value": "\"{}\""
+        },
+        {
+          "name": "2G5c6S4GADDECZM3DJ0nJw==",
+          "value": "\"NOT_ACCEPTED\""
+        },
+        {
+          "name": "OnRG9/ibnpsIBw0AW5UQ/w==",
+          "value": "false"
+        },
+        {
+          "name": "WANoiseInfo",
+          "value": "{\"privKey\":\"fYD20DDukk9uC+eXi/eGfpd6lXXKlpUi9FwzOPfj2KN720gCtDOHJwhvhqkkIc/P\",\"pubKey\":\"TV8fOX3ThjqYw1PI2sUZcjf1GM9fZQcec8c/Xwg5PB3e25mMSgN8g7JeixOGDSQi\",\"recoveryToken\":\"ThsLT6NPwpwgDaW4POaMHcr2aryuv5xzZ5NCfgaqEQ0=\",\"certificateChainBuffer\":\"C2OAJwe08vCh9nbOw3WMv5KVFcoZyo4+mFqA8TQNu5fYjBihQMigOG74mWV94x+dD2DI25JfZ9ENrJeRaQAmOxKHqAM2fz2V9Mnr7tNVK50axteicQ/IJcNlAXnp1St3JtIXktwHzK0GKouws1xpHQSSR2DpPR6PCMzA5PLBvt7nAhyVOD8iYLXUXGC6DwOCRZFfH0vikNYAjcT6TdEqEO+1ZuyestEccB2lOZv1TQ1znGrCwhT3VvfVN/ziZT5iph/EPNOzth80cqxSTRYDwDym6OeHtqw48vl8rUTNFmQ=\"}"
+        },
+        {
+          "name": "LkQkPaB6S8/M+MtRj8DOiQ==",
+          "value": "\"NOT_ACCEPTED\""
+        },
+        {
+          "name": "z4EpN4kXMeTF5l2tJC3dow==",
+          "value": "false"
+        },
+        {
+          "name": "UqgsfD9QgHW9mGElGSQkJg==",
+          "value": "\"ACCEPTED\""
+        },
+        {
+          "name": "WAWebEncKeySalt",
+          "value": "\"VM4fYxSPUnw1NDil3V4LCathsviAHLFN0sFmflWb1d8HUy6EmfGAcA59+3qYT3L7ZJO+BTHVAUt8LIwKD2P/UKzSgzXwVNwHXbrX74ZVDOmDjUGiJaZ0pHzxLtSl3vI/f30StPehK1GIJX5DjmuHO9qP2XD4+SGWUYNxW450adE=\""
+        },
+        {
+          "name": "Session",
+          "value": "nw0lw1:1764357770677"
+        },
+        {
+          "name": "zAwUsyyS5bHqQSGAiL8AnA==",
+          "value": "\"NOT_ACCEPTED\""
+        },
+        {
+          "name": "N4rmqMMeooWC1VYuZ5pYyA==",
+          "value": "false"
+        },
+        {
+          "name": "NBlzxAaT/+3ZD1QRMmRgBQ==",
+          "value": "\"NOT_ACCEPTED\""
+        },
+        {
+          "name": "CartDbLidMigrationComplete",
+          "value": "true"
+        },
+        {
+          "name": "WASyncdPrimaryAllowsAllMutations",
+          "value": "true"
+        },
+        {
+          "name": "WADailyStatsStartTime",
+          "value": "1764357744609"
+        },
+        {
+          "name": "wp68OUtSvTj0C1H5/d9tfg==",
+          "value": "false"
+        },
+        {
+          "name": "abprops_needed_early",
+          "value": "{\"web_apply_latest_db_schema_optimization_enabled\":true,\"wa_web_favicons_update_m1\":true,\"web_ui_refresh_m1\":true,\"web_retry_quota_exceeded_idb_writes\":true}"
+        },
+        {
+          "name": "LabelAssociationsLidTableMigrationComplete",
+          "value": "true"
+        },
+        {
+          "name": "last-wid-md",
+          "value": "\"5511971499031:11@c.us\""
+        },
+        {
+          "name": "B+VuRh5uUgvqn6RU7iA5fA==",
+          "value": "{\"callAdd\":\"all\",\"defenseMode\":\"off\",\"groupAdd\":\"all\",\"messages\":\"all\",\"online\":\"match_last_seen\",\"lastSeen\":\"contacts\",\"profilePicture\":\"contacts\",\"readReceipts\":\"all\",\"about\":\"contacts\"}"
+        },
+        {
+          "name": "mutex-ping-timeout",
+          "value": "1"
+        },
+        {
+          "name": "WALangPhonePref",
+          "value": "\"pt_BR\""
+        },
+        {
+          "name": "MLZCl51r4MIv83CeTRCIwA==",
+          "value": "false"
+        },
+        {
+          "name": "WARoutingInfo",
+          "value": "{\"domain\":\"fb\",\"edgeRouting\":\"CBIIBQgC\"}"
+        },
+        {
+          "name": "FavoritesLidTableMigrationComplete",
+          "value": "true"
+        },
+        {
+          "name": "MdRecentMailboxAgeDays",
+          "value": "0"
+        },
+        {
+          "name": "GyCKhfcFIJs6pBqJxm3cxQ==",
+          "value": "true"
+        },
+        {
+          "name": "kfB08eyY5JbLGV4CIF+LQA==",
+          "value": "{\"isDismissed\":false,\"firstSeenTime\":1764357752,\"lastDismissTime\":null}"
+        },
+        {
+          "name": "banzai:last_storage_flush",
+          "value": "1764357740779.18"
+        },
+        {
+          "name": "YfcPC1A0oA6uo4nsGU98wQ==",
+          "value": "0"
+        },
+        {
+          "name": "3oKVw/rZqhmtlthxFu52Jw==",
+          "value": "false"
+        },
+        {
+          "name": "WACachedProfilePicEURL",
+          "value": "\"\""
+        },
+        {
+          "name": "ChatThreadLoggingLastUploadedStartTs",
+          "value": "0"
+        },
+        {
+          "name": "WALid",
+          "value": "\"161804990832878:11@lid\""
+        },
+        {
+          "name": "MdSyncActionsActionSanitized",
+          "value": "true"
+        },
+        {
+          "name": "7m0teorYH4RRWODVPjG5Hg==",
+          "value": "\"qualidadecolmeia2025\""
+        },
+        {
+          "name": "XvYbgGRMWlXLYl3rhDJs7A==",
+          "value": "false"
+        },
+        {
+          "name": "fCBw308ftrpJsQuE/orIqQ==",
+          "value": "{\"chatLockSupportLevel\":2,\"aiThread\":{\"supportLevel\":0}}"
+        },
+        {
+          "name": "WAWebWAMBeaconingSettings",
+          "value": "\"[{\\\"key\\\":\\\"regular\\\",\\\"ts\\\":1764357744,\\\"value\\\":null}]\""
+        },
+        {
+          "name": "MdPairingTimestamp",
+          "value": "1764357744"
+        },
+        {
+          "name": "abprops-refresh-id",
+          "value": "10"
+        },
+        {
+          "name": "WaInitialHistorySynced",
+          "value": "\"true\""
+        }
+      ]
+    }
+  ]
+}
